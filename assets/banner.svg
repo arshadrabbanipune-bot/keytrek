@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="KeyTrek: learn to type without looking, one camp at a time">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.6" stop-color="#14204a"/>
+      <stop offset="1" stop-color="#1d2d63"/>
+    </linearGradient>
+    <linearGradient id="peak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3f80"/>
+      <stop offset="1" stop-color="#121a3d"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#22e4ff"/>
+      <stop offset="1" stop-color="#a6ff4d"/>
+    </linearGradient>
+    <linearGradient id="key" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26346e"/>
+      <stop offset="1" stop-color="#18224c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="440" fill="url(#sky)"/>
+  <!-- stars -->
+  <g fill="#fff" opacity="0.55">
+    <circle cx="90" cy="60" r="1.4"/><circle cx="210" cy="110" r="1"/><circle cx="380" cy="40" r="1.2"/>
+    <circle cx="520" cy="90" r="0.9"/><circle cx="700" cy="30" r="1.3"/><circle cx="860" cy="70" r="1"/>
+    <circle cx="1010" cy="35" r="1.4"/><circle cx="1180" cy="95" r="1"/><circle cx="1240" cy="40" r="1.2"/>
+  </g>
+  <!-- contour lines -->
+  <g fill="none" stroke="#22e4ff" stroke-opacity="0.08" stroke-width="1.5">
+    <path d="M0 330 C 200 300 320 360 520 320 S 900 280 1280 330"/>
+    <path d="M0 360 C 220 330 340 390 540 350 S 920 310 1280 360"/>
+    <path d="M0 390 C 240 360 360 420 560 380 S 940 340 1280 390"/>
+  </g>
+  <!-- mountains -->
+  <path d="M640 440 L900 150 L960 205 L1010 120 L1280 400 L1280 440 Z" fill="url(#peak)"/>
+  <path d="M1010 120 L985 152 L1002 146 L1015 160 L1030 140 Z" fill="#e9f1ff" opacity="0.9"/>
+  <path d="M900 150 L880 172 L896 168 L908 178 L918 168 Z" fill="#e9f1ff" opacity="0.75"/>
+  <path d="M560 440 L760 250 L830 300 L1100 440 Z" fill="#101839" opacity="0.9"/>
+  <!-- trail with camps -->
+  <path d="M700 420 C 760 390 760 350 820 330 S 900 300 905 260 S 960 210 1010 122" fill="none" stroke="url(#trail)" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
+  <g fill="#0b1026" stroke-width="3">
+    <circle cx="700" cy="420" r="7" stroke="#22e4ff"/>
+    <circle cx="820" cy="330" r="7" stroke="#4cebd9"/>
+    <circle cx="905" cy="262" r="7" stroke="#7af5a0"/>
+    <circle cx="955" cy="205" r="7" stroke="#93fa75"/>
+  </g>
+  <g transform="translate(1010 122)">
+    <line x1="0" y1="0" x2="0" y2="-34" stroke="#e9f1ff" stroke-width="2.5"/>
+    <path d="M0 -34 L24 -27 L0 -20 Z" fill="#a6ff4d"/>
+  </g>
+  <!-- title -->
+  <text x="80" y="170" font-family="Archivo, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" font-size="96" fill="#ffffff" letter-spacing="-2">Key<tspan fill="#22e4ff">Trek</tspan></text>
+  <text x="84" y="222" font-family="'Atkinson Hyperlegible', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" fill="#c9d6ff">Learn to type without looking, one camp at a time.</text>
+  <!-- home row keys -->
+  <g font-family="'Atkinson Hyperlegible Mono', Consolas, monospace" font-size="24" font-weight="700" text-anchor="middle">
+    <g transform="translate(84 270)">
+      <g><rect width="54" height="54" rx="10" fill="url(#key)" stroke="#3a4c92"/><text x="27" y="35" fill="#c9d6ff">A</text></g>
+      <g transform="translate(64 0)"><rect width="54" height="54" rx="10" fill="url(#key)" stroke="#3a4c92"/><text x="27" y="35" fill="#c9d6ff">S</text></g>
+      <g transform="translate(128 0)"><rect width="54" height="54" rx="10" fill="url(#key)" stroke="#3a4c92"/><text x="27" y="35" fill="#c9d6ff">D</text></g>
+      <g transform="translate(192 0)"><rect width="54" height="54" rx="10" fill="#22e4ff"/><text x="27" y="35" fill="#0b1026">F</text><rect x="19" y="44" width="16" height="3" rx="1.5" fill="#0b1026"/></g>
+      <g transform="translate(284 0)"><rect width="54" height="54" rx="10" fill="#a6ff4d"/><text x="27" y="35" fill="#0b1026">J</text><rect x="19" y="44" width="16" height="3" rx="1.5" fill="#0b1026"/></g>
+      <g transform="translate(348 0)"><rect width="54" height="54" rx="10" fill="url(#key)" stroke="#3a4c92"/><text x="27" y="35" fill="#c9d6ff">K</text></g>
+      <g transform="translate(412 0)"><rect width="54" height="54" rx="10" fill="url(#key)" stroke="#3a4c92"/><text x="27" y="35" fill="#c9d6ff">L</text></g>
+      <g transform="translate(476 0)"><rect width="54" height="54" rx="10" fill="url(#key)" stroke="#3a4c92"/><text x="27" y="35" fill="#c9d6ff">;</text></g>
+    </g>
+  </g>
+  <text x="84" y="370" font-family="'Atkinson Hyperlegible', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#8fa3e0">Touch-typing tutor for Windows · Base Camp → Summit · v1.8.0</text>
+</svg>
